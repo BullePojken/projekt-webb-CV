@@ -7,5 +7,11 @@ FONTS + EGNA VAL
     jag valde min font eftersom jag ville ha något som var lite "stiligare" eftersom jag skulle skrive det till Bruce Wayne, färgen tog jag för jag tycker den martchar färgen på hans tröja han har i bilden, och lyout för att jag tyckte den var snygg men också passande.
 EN DAG TILL
     om jag hade en dag till hade jag nog gjort så att texen över bilden inte hade blivigt så stor när man använder mindre "resolution". Men annars är jag rätt nöjd, jag tycker jag gjorde ett bra jobb på detta och det är den ända tanken jag har om förbättring jusst för att jag bara fick en dag extra.
-TESTPROTOKOLL
-    
+
+
+## Testprotokoll
+
+- [] Validator.nu: 0 röda fel
+- [ ] WAVE: 0 errors, landmärkena ser rätt ut
+- [ ] Slow 3G: sidan är användbar, texten syns direkt
+- [ ] Mobilvy: sidofältet staplar sig, inget skjuter utanför skärmen
