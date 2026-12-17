@@ -1,0 +1,142 @@
+:root {
+  --step--2: clamp(0.7813rem, 0.7736rem + 0.0341vw, 0.8rem);
+  --step--1: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+  --step-0: clamp(1.125rem, 1.0739rem + 0.2273vw, 1.25rem);
+  --step-1: clamp(1.35rem, 1.2631rem + 0.3864vw, 1.5625rem);
+  --step-2: clamp(1.62rem, 1.4837rem + 0.6057vw, 1.9531rem);
+  --step-3: clamp(1.944rem, 1.7405rem + 0.9044vw, 2.4414rem);
+  --step-4: clamp(2.3328rem, 2.0387rem + 1.3072vw, 3.0518rem);
+  --step-5: clamp(2.7994rem, 2.384rem + 1.8461vw, 3.8147rem);
+  --image-hight: 941;
+  --image-width: 1672;
+
+  --accent-color: #5d1313;
+
+  --front-page-size: 61.5dvh;
+}
+*{
+    margin: 0;
+    color: white;
+}
+.wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+aside{
+    background-color: var(--accent-color);
+    flex-grow: 1;
+    padding-top: 50px;
+    flex-direction: column;
+    display: flex;
+    gap: 50px;
+    flex-basis: 350px;
+
+}
+aside h4{
+    font-size: var(--step-1);
+    margin-bottom: 10px;
+}
+aside ul {
+    list-style: none;
+    
+}
+aside li{
+    margin-left: 10px;
+    line-height: 1.6rem;
+}
+
+
+.hire-button{
+    width: 70%;
+    padding: 12px 16px;
+    background-color: var(--accent-color);
+    color: white;
+    text-align: center;
+    border: none;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+    text-decoration: none;
+    margin-bottom: 40px;
+    border: solid white 1px;
+    transition: all 0.3s ease-in-out;
+
+}
+.hire-button:hover{
+    background-color: white;
+    color: var(--accent-color);
+}
+
+
+main{
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+    padding-bottom: 40px;
+    text-align: center;
+}
+.paralax{
+    overflow: hidden;
+    position: relative;
+    width: 100dvw;
+    background-color: rgb(25, 25, 25);
+    height: calc(100dvw * (var(--image-hight) / (var(--image-width))));
+    max-height: calc(var(--front-page-size) * (var(--image-hight) / var(--image-width)));
+}
+.lager1 h1{
+    font-size: 9rem;
+    color: var(--accent-color);
+}
+
+.lager2{
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    place-content: center;
+    position: absolute;
+}
+.lager2>img{
+    width: 100dvw;
+    max-width: var(--front-page-size);
+}
+.lager3{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+
+header h4{
+    color: var(--accent-color);
+    font-size: 1.6rem;
+
+}
+header h3{
+    font-size: 3rem;
+}
+header h2{
+    color: var(--accent-color);
+    font-size: 4rem
+}
+.about p{
+    color: black;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    max-width: 66ch;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: start;
+}
+
+
+/*Main*/
+main h2{
+    margin-top: 50px;
+    color: var(--accent-color);
+    font-size: var(--step-3);
+}
